@@ -1,0 +1,30 @@
+name: Problem
+description: Something didn't work. Words only - this page is public.
+title: "Problem: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public.** Don't attach logs or the problem report ZIP here: send the ZIP (Settings > About >
+        "Make a problem report") to the person who gave you the app instead. Never paste keys or passwords.
+  - type: textarea
+    id: doing
+    attributes:
+      label: What were you doing?
+      placeholder: "I asked it to check my email, then..."
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: In Settings > Updates, press "Check for updates" and it shows your version.
+      placeholder: "0.2.1"
+    validations:
+      required: true
